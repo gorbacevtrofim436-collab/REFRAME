@@ -1,0 +1,10 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>REFRAME · Режиссёрская мастерская</title><link rel="stylesheet" href="style.css">
+<header><strong><i></i>REFRAME</strong><nav><button data-page="gallery" class="on">Галерея</button><button data-page="studio">Мастерская</button><button data-page="history">История</button></nav></header>
+<main>
+<section id="gallery"><div class="row"><h1>Один сюжет, шесть жанров</h1><div id="stories"></div></div>
+<div class="screen"><img id="shot" alt=""><div class="shade"></div><div class="panel"><small id="index"></small><h2 id="title"></h2><p id="synopsis"></p><button class="accent" id="use">Разобрать сцену ↗</button> <button class="ghost" id="compare">Сравнить с оригиналом</button></div><div class="arrows"><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Дальше">→</button></div></div>
+<div id="strip"></div><details><summary>Промпт выбранного кадра</summary><p id="caption"></p></details></section>
+<section hidden id="studio"><h1>Мастерская</h1><div class="columns"><form id="editor"><label>Сюжет<textarea id="scene" required minlength="4" maxlength="1400" placeholder="Что происходит в кадре?"></textarea></label><label>Что должно сохраниться<textarea id="fixed" maxlength="600" placeholder="Внешность, предметы и их расположение"></textarea></label><div class="row"><label>Ракурс<select id="angle"></select></label><label>Настроение<select id="mood"></select></label></div><p>Жанры</p><div id="choices"></div><button class="accent">Собрать промпты →</button></form><article id="out">Опишите сцену и выберите жанры. Здесь появятся тексты для генератора изображений.</article></div></section>
+<section hidden id="history"><h1>История проектов</h1><div id="log"></div></section></main>
+<dialog><button id="close">Закрыть ×</button><div class="columns"><figure><img id="original"><figcaption>Исходный кадр</figcaption></figure><figure><img id="version"><figcaption id="result"></figcaption></figure></div></dialog>
+<script src="app.js"></script></html>

@@ -1,0 +1,27 @@
+[
+  [
+    "references/street",
+    "Горизонтальный кадр 16:9, реалистичная постановочная фотография, нейтральный мягкий свет. Поздним вечером молодой мужчина у подъезда видит, как незнакомец в шляпе ставит на тротуар закрытый красный чемодан. Слева по пояс в профиль крупно темноволосый молодой мужчина в горчичной куртке, справа в полный рост незнакомец в чёрном пальто и шляпе наклонился и держит ручку единственного красного жёсткого чемодана, который уже касается земли у двери. Пустая улица, видны оба человека. Без надписей."
+  ],
+  [
+    "experiments/01",
+    "Поздним вечером молодой мужчина у подъезда видит, как незнакомец в шляпе ставит на тротуар закрытый красный чемодан. Нарисуй в жанре детектива."
+  ],
+  [
+    "experiments/02",
+    "Ты оператор детективного фильма. Покажи момент передачи улики так, чтобы зритель ощутил подозрение. Поздним вечером молодой мужчина у подъезда видит, как незнакомец в шляпе ставит на тротуар закрытый красный чемодан."
+  ],
+  [
+    "references/station",
+    "Wide 16:9 realistic neutral film still. On an empty train platform a young adult woman with a short black bob and a red coat on left holds a lit brass lantern above her head to signal an approaching train on right. Front of train visible, mist, blue twilight, no lettering."
+  ],
+  [
+    "references/sea",
+    "Wide 16:9 realistic neutral film still. On a stony beach a bearded man in a yellow raincoat kneeling on left lifts ONE clear corked glass bottle with a rolled white letter inside from surf, striped lighthouse on right in background. Side view, bottle clearly visible in hand, no text."
+  ],
+  [
+    "experiments/06",
+    "Локальная правка. Сохрани этот кадр без изменения композиции, света, лиц и цвета чемодана. Удали только две яркие фары вдали в центре улицы и их отражение, чтобы улица была совершенно пустой. Не меняй людей и дверь.",
+    "static/frames/street-noir.png"
+  ]
+]
